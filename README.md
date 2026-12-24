@@ -148,6 +148,17 @@ The digital loan business case offers an expected return of 5.50×, but the down
 | `platform_users.csv` | Customer and merchant platform dataset. |
 | Final conclusions document | Consolidated business findings and recommendations. |
 
+## Contribution
+
+This capstone was completed individually.
+
+## Additional Excel Practice
+
+`Excel practice - quartile and frequency analysis.xlsx` is a separate exercise and is not part of the Sahyadri Bank project. It uses sample marks from three tests to show:
+
+- Quartile analysis (minimum, Q1, median, Q3 and maximum) using Excel's QUARTILE functions
+- Frequency distribution of marks across score ranges
+
 ## Conclusion
 
 This project helped me understand how financial analysis and business analytics can be used together to evaluate business decisions.
