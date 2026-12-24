@@ -141,7 +141,7 @@ The digital loan business case offers an expected return of 5.50×, but the down
 | File | Description |
 |---|---|
 | `Sahyadri_bank_analysis (1).ipynb` | Python notebook containing data cleaning, calculations, analysis and visualisations. |
-| `analysis.xlsx` | Excel workbook containing project calculations and financial analysis. |
+| `analysis(1).xlsx` | Excel workbook containing project calculations and financial analysis. |
 | `Sahyadri Bank.pbix` | Interactive Power BI dashboard. |
 | `domains.csv` | Business domain dataset. |
 | `initiatives.csv` | Digital transformation initiatives dataset. |
